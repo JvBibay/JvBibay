@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jose Vincent Bibay 🐉</h1>
+<h1 align="center">Hi, I'm Jose Vincent Bibay </h1>
 
 <p align="center">
   Developer building practical, people-first apps — from budget trackers to healthcare tools.
