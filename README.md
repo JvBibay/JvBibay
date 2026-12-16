@@ -26,11 +26,6 @@ Offline-first, private by design, installable as a PWA and Android app.
 | [Mobile-Healthcare](https://github.com/JvBibay/Mobile-Healthcare) | Mobile healthcare app |
 | [Employee-management](https://github.com/JvBibay/Employee-management) | Employee management system |
 
-## 💼 Professional work
-
-**Tech Ignite Business Solutions** · People Navee X HR system
-At Tech Ignite Business Solutions, we build the People Navee X HR system on the Odoo framework. The product is owned by the company, so its source code isn't public.
-
 ## 🛠️ Tech I work with
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
