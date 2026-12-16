@@ -28,8 +28,8 @@ Offline-first, private by design, installable as a PWA and Android app.
 
 ## 💼 Professional work
 
-**People Navee X — HR system** · Odoo
-I work with Odoo on the People Navee X HR system. The product is owned by the company, so its source code isn't public.
+**Tech Ignite Business Solutions** · People Navee X HR system
+At Tech Ignite Business Solutions, we build the People Navee X HR system on the Odoo framework. The product is owned by the company, so its source code isn't public.
 
 ## 🛠️ Tech I work with
 
